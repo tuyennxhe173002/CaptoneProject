@@ -2,6 +2,7 @@ import React from "react";
 import { Outlet } from "react-router-dom";
 import Snowfall from "../components/effects/Snowfall";
 import MusicFloatingControl from "../components/music/MusicFloatingControl";
+import WelcomeModal from "../components/common/WelcomeModal";
 
 export default function PublicLayout() {
   return (
@@ -24,6 +25,9 @@ export default function PublicLayout() {
 
       {/* ✅ ICON NHẠC – LUÔN HIỆN */}
       <MusicFloatingControl />
+
+      {/* 🎉 MODAL CHÀO MỪNG – CHỈ HIỆN LẦN ĐẦU */}
+      <WelcomeModal />
     </div>
   );
 }
